@@ -1,0 +1,25 @@
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Trained model files
+models/*.pkl
+*.joblib
+
+# Pretrained embeddings
+embeddings/glove/*.txt
+embeddings/word2vec/*.model
+embeddings/word2vec/*.kv
+
+# Experiment outputs
+results/*/
+
+# Keep accuracy charts
+!results/accuracy_charts/
+!results/accuracy_charts/*.png
